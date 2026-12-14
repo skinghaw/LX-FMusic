@@ -30,7 +30,8 @@
 
 ## 🆕 更新与修复
 
-见 [Releases](../../releases)。发布说明里只列**改了什麼**，不写版本号。
+- 详细更新内容见 [CHANGELOG.md](CHANGELOG.md)（只列**改了什麼**，不写版本号）
+- 安装包与历史发布说明见 [Releases](../../releases)
 
 ## 🔧 音源脚本
 
